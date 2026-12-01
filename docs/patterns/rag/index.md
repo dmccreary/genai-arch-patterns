@@ -42,13 +42,13 @@ Fine-tuned Model Pattern, Agentic RAG Pattern, Multi-Modal RAG Pattern
 3. [Seven Failure Points When Engineering a Retrieval Augmented Generation System](https://arxiv.org/abs/2401.05856) - 2024 - arXiv - Practical guide identifying common pitfalls and solutions in RAG implementation
 
 ## Description
-A variation of [Prompt Enrichment](./prompt-enrichment.md) where a search engine is used to add additional knowledge to a prompt to increase
+A variation of [Prompt Enrichment](../prompt-enrichment.md) where a search engine is used to add additional knowledge to a prompt to increase
 response output.
 
 RAG is often used as a lower-cost method for including local knowledge
 with general knowledge.
 
-Many RAG designs focus on the use of a [Vector Database](../concepts/vector-database.md) to find text that is similar to a given prompt.
+Many RAG designs focus on the use of a [Vector Database](../../concepts/vector-database.md) to find text that is similar to a given prompt.
 
 RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia.
 

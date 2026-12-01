@@ -6,4 +6,4 @@ Most vector databases use [Embeddings](./embeddings.md) to find similar items.
 
 ## Related Patterns
 
-[RAG](../patterns/rag.md)
+[RAG](../patterns/rag/index.md)

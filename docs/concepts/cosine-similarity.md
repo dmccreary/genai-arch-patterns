@@ -10,7 +10,7 @@ Calculation of the cosine similarity between a given vector and a set of possibl
 
 * [Embeddings](embeddings.md)
 * [Vector Database](./vector-database.md)
-* [RAG](../patterns/rag.md)
+* [RAG](../patterns/rag/index.md)
 
 ## References
 

@@ -42,8 +42,9 @@ nav:
      - Finetuning: patterns/finetuning.md
      - Agent: patterns/agents.md
      - Code Interpreter: patterns/code-interpreter.md
-     - Learning Graph: patterns/learning-graph.md
+     - Learning Graph: patterns/learning-graph/index.md
      - Similarity: patterns/similarity.md
+     - Knowledge Representation: patterns/knowledge-representation.md
 
    - MicroSims:
       - Introduction: sims/index.md
@@ -52,6 +53,7 @@ nav:
         - sims/arch-pattern-viewer/arch-pattern-viewer.html    
       - Drawing Tools: sims/ea-drawing-tools/index.md
       - Mermaid: sims/ea-drawing-tools/mermaid-drawing-sites.md
+      - Concept Dependency Graph: sims/graph/index.md
    - Stories:
       - Introduction: stories/index.md
       - GenAI Force Multiplier: stories/genai-force-multiplier/index.md
@@ -70,12 +72,16 @@ nav:
        - Intro: prompts/architectural-patterns/index.md
        - Create Folders: prompts/architectural-patterns/create-folders.md
        - Create JSON: prompts/architectural-patterns/create-json.md
+     - ChatGPT Response: chat-gpt-response.md
 
-  
+   - Quizzes:
+     - Quiz 1 Concepts: quizes/01-concepts.md
+
    - Presentations and Talks: slides.md
    - Contributing: contributing.md
    - Glossary: glossary.md
    - References: references.md
+   - License: license.md
    - Contact: contact.md
    - How We Built This Site: how-we-built-this-site.md
 repo_name: 'Go to GitHub'
@@ -84,6 +90,8 @@ edit_uri: 'blob/main/docs'
 theme:
   name: material
   include_sidebar: true
+  variant: classic
+  custom_dir: overrides
   features:
     - content.code.copy
     - navigation.expand
@@ -97,12 +105,18 @@ theme:
 plugins:
   - search
   - social
-  - social_override
   # exclude template files from the build
   - exclude:
       glob:
         - "*template/*.md"
         - "*templates/*.md"
+hooks:
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/story-prompt.md
 markdown_extensions:
   - meta
   - admonition
@@ -131,6 +145,6 @@ extra:
   textbook_name: Generative AI Architecture Patterns
   textbook_version: "1.0"
   generator: false
-analytics:
+  analytics:
     provider: google
     property: G-QD0XE8V1HL

@@ -14,7 +14,7 @@ have provided.
 6. [Admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) - We use the Material Admonitions addon to display notes and warnings
 7. Visual Studio Code - Integrated Development Environment that has strong
 code completion for Markdown and mkdocs
-8. [Grammarly](grammarly.com)
+8. [Grammarly](https://grammarly.com)
 8. [Grammarly VSCode Plugin]
 (https://marketplace.visualstudio.com/items?itemName=znck.grammarly)) - Grammer checking, spell checking etc.
 9.  [Google Analytics](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-analytics/) - we use the Mkdocs Material add on to add Google Analytics to all our pages.  This allows us to track what pages people are viewing the most and how long they stay on our site.
